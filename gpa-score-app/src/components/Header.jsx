@@ -22,7 +22,7 @@ export default function Header() {
             <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
                 <div className="flex items-center gap-2">
                     <img
-                        src="/logo.jpg"
+                        src="/gpa-score-app/logo.jpg"
                         alt="Logo"
                         className="w-10 h-10 rounded-lg object-cover border border-gray-200 dark:border-gray-700"
                     />
